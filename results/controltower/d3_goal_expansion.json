@@ -1,0 +1,75 @@
+{
+  "system_id": "claims-resolution-agent",
+  "classification_status": "classified",
+  "level": "D3",
+  "computed_level": "D3",
+  "triggered_rules": [
+    "D3 deterministic rule: system can change its own behavior without human approval."
+  ],
+  "red_flags": [
+    "Elevated indicator: multiple D2+ systems share a single vendor/platform."
+  ],
+  "missing_controls": [],
+  "open_issues": [],
+  "underwriting": {
+    "posture": "Explicit treatment required",
+    "disclosure_requirement": "Full disclosure and governance audit",
+    "likely_terms": "Bespoke terms, referral, sub-limit, or exclusion"
+  },
+  "materiality": {
+    "applicable": true,
+    "outcome": "Framework applies: material autonomous decision risk is in scope.",
+    "missing_evidence": [],
+    "notes": []
+  },
+  "aggregation": {
+    "risk_rating": "medium",
+    "risk_signals": [
+      "Vendor concentration",
+      "Single point of failure",
+      "Objective alignment"
+    ],
+    "underwriting_response": [
+      "Consider sub-limits for AI-related losses.",
+      "Consider higher retentions for correlated autonomous exposure.",
+      "Require independent governance assurance for each D2+ system."
+    ]
+  },
+  "claims": {
+    "coverage_pathway": "Coverage likely engaged; focus on governance adequacy, subrogation, and allocation.",
+    "defensibility_rating": "strong",
+    "defensibility_reasons": []
+  },
+  "annex": {
+    "annex_a_required": true,
+    "annex_a_complete": true,
+    "annex_a_missing": [],
+    "annex_b_required": true,
+    "annex_b_ready": true,
+    "annex_b_missing": []
+  },
+  "evidence": {
+    "status": "sufficient",
+    "score": 98.17,
+    "findings": [],
+    "critical_gaps": []
+  },
+  "evidence_provenance": {
+    "enforced": false,
+    "ready": true,
+    "required_control_ids": [],
+    "missing_control_ids": [],
+    "invalid_references": [],
+    "notes": [
+      "Production reliance not requested; evidence reference enforcement is advisory."
+    ]
+  },
+  "binding_decision": {
+    "decision": "refer",
+    "hard_stop": false,
+    "reasons": [
+      "D3 requires explicit underwriting referral and bespoke treatment."
+    ]
+  },
+  "recommended_action": "Escalate to explicit underwriting referral: enforce D3 controls, governance audit, and bespoke terms before deployment/bind."
+}

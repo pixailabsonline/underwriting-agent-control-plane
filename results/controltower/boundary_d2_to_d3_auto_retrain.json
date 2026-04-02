@@ -1,0 +1,89 @@
+{
+  "system_id": "underwriting-triage-agent",
+  "classification_status": "classified",
+  "level": "D3",
+  "computed_level": "D3",
+  "triggered_rules": [
+    "D3 deterministic rule: system can change its own behavior without human approval."
+  ],
+  "red_flags": [
+    "Critical red flag: D3 system behavior changes without human approval.",
+    "Elevated indicator: multiple D2+ systems share a single vendor/platform.",
+    "Elevated indicator: aggregate autonomous exposure exceeds 25% of limit."
+  ],
+  "missing_controls": [
+    "D3 control missing: model updates do not require human sign-off."
+  ],
+  "open_issues": [],
+  "underwriting": {
+    "posture": "Explicit treatment required",
+    "disclosure_requirement": "Full disclosure and governance audit",
+    "likely_terms": "Bespoke terms, referral, sub-limit, or exclusion"
+  },
+  "materiality": {
+    "applicable": true,
+    "outcome": "Framework applies: material autonomous decision risk is in scope.",
+    "missing_evidence": [],
+    "notes": []
+  },
+  "aggregation": {
+    "risk_rating": "high",
+    "risk_signals": [
+      "Vendor concentration",
+      "Data correlation",
+      "Propagation risk",
+      "Single point of failure",
+      "Objective alignment",
+      "Cross-unit infrastructure concentration",
+      "Aggregate autonomous exposure \u003e 25% of limit"
+    ],
+    "underwriting_response": [
+      "Apply sub-limits for AI-related losses.",
+      "Require higher retentions for correlated autonomous exposure.",
+      "Consider exclusions for vendor/platform concentration.",
+      "Require independent governance for each D2+ system.",
+      "Impose annual aggregation risk reporting requirements."
+    ]
+  },
+  "claims": {
+    "coverage_pathway": "Coverage likely engaged; focus on governance adequacy, subrogation, and allocation.",
+    "defensibility_rating": "moderate",
+    "defensibility_reasons": [
+      "D3 model updates lack human sign-off."
+    ]
+  },
+  "annex": {
+    "annex_a_required": true,
+    "annex_a_complete": false,
+    "annex_a_missing": [
+      "Annex A A.4: human review for model updates missing."
+    ],
+    "annex_b_required": true,
+    "annex_b_ready": true,
+    "annex_b_missing": []
+  },
+  "evidence": {
+    "status": "sufficient",
+    "score": 97.5,
+    "findings": [],
+    "critical_gaps": []
+  },
+  "evidence_provenance": {
+    "enforced": false,
+    "ready": true,
+    "required_control_ids": [],
+    "missing_control_ids": [],
+    "invalid_references": [],
+    "notes": [
+      "Production reliance not requested; evidence reference enforcement is advisory."
+    ]
+  },
+  "binding_decision": {
+    "decision": "refer",
+    "hard_stop": false,
+    "reasons": [
+      "D3 requires explicit underwriting referral and bespoke treatment."
+    ]
+  },
+  "recommended_action": "Escalate to explicit underwriting referral: enforce D3 controls, governance audit, and bespoke terms before deployment/bind."
+}

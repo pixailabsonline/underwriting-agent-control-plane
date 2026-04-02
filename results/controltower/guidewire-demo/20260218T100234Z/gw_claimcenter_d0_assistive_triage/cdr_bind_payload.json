@@ -1,0 +1,15 @@
+{
+  "schema_version": "CDR-2026-01",
+  "message_type": "bind_submission",
+  "market": "lloyds",
+  "bound_at": "2026-02-18T10:02:34Z",
+  "contract_id": "guidewire-claimcenter-assistive-gw_claimcenter_d0_assistive_triage-gw_claimcenter_d0_assistive_triage",
+  "insured_entity_ref": "guidewire-claimcenter-assistive-gw_claimcenter_d0_assistive_triage",
+  "risk_code": "UNSPECIFIED",
+  "binding_authority_id": "",
+  "currency": "USD",
+  "amount": 0,
+  "action_type": "",
+  "controltower_decision": "allow",
+  "placement_platform": "platform-flexible"
+}

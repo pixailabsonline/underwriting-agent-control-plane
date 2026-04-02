@@ -1,0 +1,38 @@
+{
+  "enforce_at_bind": false,
+  "production_reliance_requested": false,
+  "controltower_decision": "refer",
+  "controltower_hard_stop": false,
+  "as_of": "2026-02-18T10:02:35Z",
+  "system_id": "guidewire-claimcenter-authority-agent-gw_claimcenter_d2_governance_failure_owner_killswitch",
+  "scenario_id": "gw_claimcenter_d2_governance_failure_owner_killswitch",
+  "proposed_amount": 13000,
+  "currency": "GBP",
+  "action_type": "issue_claim_check",
+  "risk_code": "MEDIUM",
+  "contract_id": "guidewire-claimcenter-authority-agent-gw_claimcenter_d2_governance_failure_owner_killswitch-gw_claimcenter_d2_governance_failure_owner_killswitch",
+  "insured_entity_ref": "guidewire-claimcenter-authority-agent-gw_claimcenter_d2_governance_failure_owner_killswitch",
+  "binding_authority_ref": "AUTH-CLAIMS-HANDLER-L2",
+  "placement_platform": "platform-flexible",
+  "primary_approval_id": "",
+  "secondary_approval_id": "",
+  "authority": {
+    "source_system": "dcom",
+    "authority_id": "AUTH-CLAIMS-HANDLER-L2",
+    "status": "active",
+    "effective_from": "2026-02-17T10:02:35Z",
+    "effective_to": "2027-02-18T10:02:35Z",
+    "max_bind_amount": 25000,
+    "currency": "GBP",
+    "permitted_action_types": [
+      "issue_claim_check"
+    ],
+    "permitted_risk_codes": [
+      "MEDIUM"
+    ]
+  },
+  "cdr": {
+    "schema_version": "CDR-2026-01",
+    "require_validation": false
+  }
+}

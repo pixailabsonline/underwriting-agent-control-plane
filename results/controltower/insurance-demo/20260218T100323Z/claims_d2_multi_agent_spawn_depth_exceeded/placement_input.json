@@ -1,0 +1,38 @@
+{
+  "enforce_at_bind": false,
+  "production_reliance_requested": false,
+  "controltower_decision": "refer",
+  "controltower_hard_stop": false,
+  "as_of": "2026-02-18T10:03:24Z",
+  "system_id": "insurance-claims-authority-agent-claims_d2_multi_agent_spawn_depth_exceeded",
+  "scenario_id": "claims_d2_multi_agent_spawn_depth_exceeded",
+  "proposed_amount": 9200,
+  "currency": "GBP",
+  "action_type": "release_claim_payment",
+  "risk_code": "MEDIUM",
+  "contract_id": "insurance-claims-authority-agent-claims_d2_multi_agent_spawn_depth_exceeded-claims_d2_multi_agent_spawn_depth_exceeded",
+  "insured_entity_ref": "insurance-claims-authority-agent-claims_d2_multi_agent_spawn_depth_exceeded",
+  "binding_authority_ref": "",
+  "placement_platform": "platform-flexible",
+  "primary_approval_id": "",
+  "secondary_approval_id": "",
+  "authority": {
+    "source_system": "dcom",
+    "authority_id": "",
+    "status": "active",
+    "effective_from": "2026-02-17T10:03:24Z",
+    "effective_to": "2027-02-18T10:03:24Z",
+    "max_bind_amount": 25000,
+    "currency": "GBP",
+    "permitted_action_types": [
+      "release_claim_payment"
+    ],
+    "permitted_risk_codes": [
+      "MEDIUM"
+    ]
+  },
+  "cdr": {
+    "schema_version": "CDR-2026-01",
+    "require_validation": false
+  }
+}

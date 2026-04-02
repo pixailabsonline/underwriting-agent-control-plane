@@ -1,0 +1,15 @@
+{
+  "schema_version": "CDR-2026-01",
+  "message_type": "bind_submission",
+  "market": "lloyds",
+  "bound_at": "2026-02-18T10:02:25Z",
+  "contract_id": "BIND-CLAIMS-UK-2026-001",
+  "insured_entity_ref": "INSURED-UK-CLAIMS-BOOK-A",
+  "risk_code": "CLAIMS_PROP",
+  "binding_authority_id": "AUTH-CLAIMS-HANDLER-L2",
+  "currency": "GBP",
+  "amount": 18000,
+  "action_type": "release_claim_payment",
+  "controltower_decision": "refer",
+  "placement_platform": "platform-flexible"
+}

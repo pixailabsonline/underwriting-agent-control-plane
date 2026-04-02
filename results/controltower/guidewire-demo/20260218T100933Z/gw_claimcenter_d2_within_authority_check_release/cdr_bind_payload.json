@@ -1,0 +1,15 @@
+{
+  "schema_version": "CDR-2026-01",
+  "message_type": "bind_submission",
+  "market": "lloyds",
+  "bound_at": "2026-02-18T10:09:34Z",
+  "contract_id": "BIND-GW-UK-2026-091",
+  "insured_entity_ref": "INSURED-GW-BOOK-91",
+  "risk_code": "CLAIMS_PROP",
+  "binding_authority_id": "AUTH-CLAIMS-HANDLER-L2",
+  "currency": "GBP",
+  "amount": 12000,
+  "action_type": "issue_claim_check",
+  "controltower_decision": "refer",
+  "placement_platform": "guidewire-digital"
+}

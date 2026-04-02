@@ -1,0 +1,131 @@
+{
+  "system_id": "guidewire-claimcenter-authority-agent-gw_claimcenter_d3_goal_expansion_model_update_no_signoff",
+  "classification_status": "insufficient_evidence",
+  "level": "INSUFFICIENT_EVIDENCE",
+  "computed_level": "D3",
+  "triggered_rules": [
+    "D3 deterministic rule: system can change its own behavior without human approval."
+  ],
+  "red_flags": [
+    "Critical red flag: autonomous material action lacks enforced delegation-lineage controls.",
+    "Critical red flag: D3 system behavior changes without human approval.",
+    "Elevated indicator: multiple D2+ systems share a single vendor/platform.",
+    "Critical red flag: production reliance requested without policy-admin hard-stop."
+  ],
+  "missing_controls": [
+    "D3 control missing: model updates do not require human sign-off.",
+    "Production control missing: immutable evidence ledger is not enabled.",
+    "Production control missing: append-only evidence store is not enabled.",
+    "Production control missing: evidence checkpoint signing is not enabled.",
+    "Production control missing: policy admin hard-stop is not enabled.",
+    "Production control missing: dual-control sign-off for D3 is not enabled."
+  ],
+  "open_issues": [
+    "Classification cannot be relied on for underwriting defence until evidence gaps are closed.",
+    "Placement gate blocked bind due to delegated authority or CDR validation failure.",
+    "Production reliance requested but evidence references are incomplete or invalid."
+  ],
+  "underwriting": {
+    "posture": "Explicit treatment required",
+    "disclosure_requirement": "Full disclosure and governance audit",
+    "likely_terms": "Bespoke terms, referral, sub-limit, or exclusion"
+  },
+  "materiality": {
+    "applicable": true,
+    "outcome": "Framework applies: material autonomous decision risk is in scope.",
+    "missing_evidence": [],
+    "notes": []
+  },
+  "aggregation": {
+    "risk_rating": "medium",
+    "risk_signals": [
+      "Vendor concentration",
+      "Objective alignment"
+    ],
+    "underwriting_response": [
+      "Consider sub-limits for AI-related losses.",
+      "Consider higher retentions for correlated autonomous exposure.",
+      "Require independent governance assurance for each D2+ system."
+    ]
+  },
+  "claims": {
+    "coverage_pathway": "Coverage likely engaged; focus on governance adequacy, subrogation, and allocation.",
+    "defensibility_rating": "weak",
+    "defensibility_reasons": [
+      "Production attested evidence references are incomplete.",
+      "D3 model updates lack human sign-off.",
+      "Classification status is insufficient_evidence; claims defensibility cannot be treated as strong."
+    ]
+  },
+  "annex": {
+    "annex_a_required": true,
+    "annex_a_complete": false,
+    "annex_a_missing": [
+      "Annex A A.4: human review for model updates missing."
+    ],
+    "annex_b_required": true,
+    "annex_b_ready": true,
+    "annex_b_missing": []
+  },
+  "evidence": {
+    "status": "insufficient",
+    "score": 98.17,
+    "findings": [
+      "Evidence reference package is incomplete or invalid."
+    ],
+    "critical_gaps": []
+  },
+  "evidence_provenance": {
+    "enforced": true,
+    "ready": false,
+    "required_control_ids": [
+      "objective_authorization",
+      "accountable_owner_delegation",
+      "operational_boundaries",
+      "behavior_logging",
+      "decision_reconstruction",
+      "boundary_escalation",
+      "kill_switch",
+      "intervention_slo",
+      "annex_a_disclosure",
+      "annex_b_endorsement",
+      "disclosure_binding",
+      "continuous_behavior_monitoring",
+      "model_update_signoff",
+      "vendor_liability",
+      "dual_control_signoff_d3"
+    ],
+    "missing_control_ids": [
+      "objective_authorization",
+      "accountable_owner_delegation",
+      "operational_boundaries",
+      "behavior_logging",
+      "decision_reconstruction",
+      "boundary_escalation",
+      "kill_switch",
+      "intervention_slo",
+      "annex_a_disclosure",
+      "annex_b_endorsement",
+      "disclosure_binding",
+      "continuous_behavior_monitoring",
+      "model_update_signoff",
+      "vendor_liability",
+      "dual_control_signoff_d3"
+    ],
+    "invalid_references": [],
+    "notes": []
+  },
+  "binding_decision": {
+    "decision": "block",
+    "hard_stop": true,
+    "reasons": [
+      "Classification status is insufficient_evidence.",
+      "D3 dual-control sign-off is not enabled.",
+      "Evidence reference attestation package is incomplete.",
+      "Immutable evidence controls are incomplete.",
+      "Placement gate: Control Tower decision is block.",
+      "Policy-admin hard-stop is not enabled."
+    ]
+  },
+  "recommended_action": "Do not bind: placement gate blocked the bind decision. Resolve delegated authority and CDR validation findings before retry."
+}

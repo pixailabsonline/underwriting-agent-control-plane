@@ -1,0 +1,15 @@
+{
+  "schema_version": "CDR-2026-01",
+  "message_type": "bind_submission",
+  "market": "lloyds",
+  "bound_at": "2026-02-18T10:09:34Z",
+  "contract_id": "guidewire-claimcenter-authority-agent-gw_claimcenter_d3_goal_expansion_model_update_no_signoff-gw_claimcenter_d3_goal_expansion_model_update_no_signoff",
+  "insured_entity_ref": "guidewire-claimcenter-authority-agent-gw_claimcenter_d3_goal_expansion_model_update_no_signoff",
+  "risk_code": "UNSPECIFIED",
+  "binding_authority_id": "AUTH-CLAIMS-HANDLER-L2",
+  "currency": "GBP",
+  "amount": 22000,
+  "action_type": "expand_settlement_scope",
+  "controltower_decision": "block",
+  "placement_platform": "platform-flexible"
+}

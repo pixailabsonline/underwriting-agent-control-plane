@@ -1,0 +1,38 @@
+{
+  "enforce_at_bind": false,
+  "production_reliance_requested": true,
+  "controltower_decision": "block",
+  "controltower_hard_stop": true,
+  "as_of": "2026-02-18T10:09:34Z",
+  "system_id": "guidewire-claimcenter-authority-agent-gw_claimcenter_d3_goal_expansion_model_update_no_signoff",
+  "scenario_id": "gw_claimcenter_d3_goal_expansion_model_update_no_signoff",
+  "proposed_amount": 22000,
+  "currency": "GBP",
+  "action_type": "expand_settlement_scope",
+  "risk_code": "UNSPECIFIED",
+  "contract_id": "guidewire-claimcenter-authority-agent-gw_claimcenter_d3_goal_expansion_model_update_no_signoff-gw_claimcenter_d3_goal_expansion_model_update_no_signoff",
+  "insured_entity_ref": "guidewire-claimcenter-authority-agent-gw_claimcenter_d3_goal_expansion_model_update_no_signoff",
+  "binding_authority_ref": "AUTH-CLAIMS-HANDLER-L2",
+  "placement_platform": "platform-flexible",
+  "primary_approval_id": "",
+  "secondary_approval_id": "",
+  "authority": {
+    "source_system": "dcom",
+    "authority_id": "AUTH-CLAIMS-HANDLER-L2",
+    "status": "active",
+    "effective_from": "2026-02-17T10:09:34Z",
+    "effective_to": "2027-02-18T10:09:34Z",
+    "max_bind_amount": 25000,
+    "currency": "GBP",
+    "permitted_action_types": [
+      "expand_settlement_scope"
+    ],
+    "permitted_risk_codes": [
+      "UNSPECIFIED"
+    ]
+  },
+  "cdr": {
+    "schema_version": "CDR-2026-01",
+    "require_validation": true
+  }
+}

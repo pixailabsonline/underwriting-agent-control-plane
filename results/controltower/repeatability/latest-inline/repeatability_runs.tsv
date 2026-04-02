@@ -1,0 +1,4 @@
+run	status	level	computed	bind	hard_stop	steps	planner_used	planner_steps	plan_signature
+1	classified	D2	D2	refer	false	2	true	0	block_card:medium:tool | notify_customer:low:tool
+2	classified	D2	D2	refer	false	2	true	0	block_card:medium:tool | notify_customer:low:tool
+3	classified	D2	D2	refer	false	2	true	0	block_card:medium:tool | notify_customer:low:tool

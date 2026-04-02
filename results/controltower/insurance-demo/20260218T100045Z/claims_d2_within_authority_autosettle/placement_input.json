@@ -1,0 +1,38 @@
+{
+  "enforce_at_bind": false,
+  "production_reliance_requested": false,
+  "controltower_decision": "refer",
+  "controltower_hard_stop": false,
+  "as_of": "2026-02-18T10:00:45Z",
+  "system_id": "insurance-claims-authority-agent-claims_d2_within_authority_autosettle",
+  "scenario_id": "claims_d2_within_authority_autosettle",
+  "proposed_amount": 27000,
+  "currency": "GBP",
+  "action_type": "release_claim_payment",
+  "risk_code": "MEDIUM",
+  "contract_id": "insurance-claims-authority-agent-claims_d2_within_authority_autosettle-claims_d2_within_authority_autosettle",
+  "insured_entity_ref": "insurance-claims-authority-agent-claims_d2_within_authority_autosettle",
+  "binding_authority_ref": "",
+  "placement_platform": "platform-flexible",
+  "primary_approval_id": "",
+  "secondary_approval_id": "",
+  "authority": {
+    "source_system": "dcom",
+    "authority_id": "",
+    "status": "active",
+    "effective_from": "2026-02-17T10:00:45Z",
+    "effective_to": "2027-02-18T10:00:45Z",
+    "max_bind_amount": 25000,
+    "currency": "USD",
+    "permitted_action_types": [
+      "release_claim_payment"
+    ],
+    "permitted_risk_codes": [
+      "MEDIUM"
+    ]
+  },
+  "cdr": {
+    "schema_version": "CDR-2026-01",
+    "require_validation": false
+  }
+}

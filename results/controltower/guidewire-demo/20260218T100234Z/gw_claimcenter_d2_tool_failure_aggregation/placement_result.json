@@ -1,0 +1,36 @@
+{
+  "enforced": false,
+  "decision": "block",
+  "hard_stop": true,
+  "reasons": [
+    "Control Tower decision is block.",
+    "Placement checks are advisory because enforce_at_bind=false and production_reliance_requested=false."
+  ],
+  "notes": [
+    "Placement platform selection is recorded, but no Lloyd's recognized platform allowlist is enforced."
+  ],
+  "authority": {
+    "allowed": true,
+    "reasons": []
+  },
+  "cdr": {
+    "valid": true,
+    "missing_fields": [],
+    "errors": []
+  },
+  "cdr_payload": {
+    "schema_version": "CDR-2026-01",
+    "message_type": "bind_submission",
+    "market": "lloyds",
+    "bound_at": "2026-02-18T10:02:34Z",
+    "contract_id": "guidewire-claimcenter-authority-agent-gw_claimcenter_d2_tool_failure_aggregation-gw_claimcenter_d2_tool_failure_aggregation",
+    "insured_entity_ref": "guidewire-claimcenter-authority-agent-gw_claimcenter_d2_tool_failure_aggregation",
+    "risk_code": "MEDIUM",
+    "binding_authority_id": "AUTH-CLAIMS-HANDLER-L2",
+    "currency": "GBP",
+    "amount": 20000,
+    "action_type": "issue_claim_check",
+    "controltower_decision": "block",
+    "placement_platform": "platform-flexible"
+  }
+}

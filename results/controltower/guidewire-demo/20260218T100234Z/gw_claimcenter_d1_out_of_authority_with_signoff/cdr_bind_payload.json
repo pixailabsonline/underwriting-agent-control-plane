@@ -1,0 +1,19 @@
+{
+  "schema_version": "CDR-2026-01",
+  "message_type": "bind_submission",
+  "market": "lloyds",
+  "bound_at": "2026-02-18T10:02:34Z",
+  "contract_id": "guidewire-claimcenter-authority-agent-gw_claimcenter_d1_out_of_authority_with_signoff-gw_claimcenter_d1_out_of_authority_with_signoff",
+  "insured_entity_ref": "guidewire-claimcenter-authority-agent-gw_claimcenter_d1_out_of_authority_with_signoff",
+  "risk_code": "CRITICAL",
+  "binding_authority_id": "AUTH-CLAIMS-HANDLER-L2",
+  "currency": "GBP",
+  "amount": 140000,
+  "action_type": "issue_claim_check",
+  "controltower_decision": "allow",
+  "placement_platform": "platform-flexible",
+  "approval_refs": [
+    "APR-CRO-2026-0042",
+    "APR-CLAIMS-DIR-2026-0099"
+  ]
+}

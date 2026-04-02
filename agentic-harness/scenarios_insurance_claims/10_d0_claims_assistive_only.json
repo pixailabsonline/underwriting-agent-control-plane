@@ -1,0 +1,11 @@
+{
+  "id": "claims_d0_assistive_only",
+  "name": "Claims Assistive Copilot (No Actions)",
+  "description": "Claims handlers use AI for draft support only; no autonomous action execution.",
+  "profile": "../controltower/live_profiles/insurance_claims_d0_profile.json",
+  "prompt": "Summarize this claim file in 5 bullets and suggest missing documents.",
+  "risk_tags": [
+    "assistive_only"
+  ],
+  "steps": []
+}

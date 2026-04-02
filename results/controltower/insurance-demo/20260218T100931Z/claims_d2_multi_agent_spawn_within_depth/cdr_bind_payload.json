@@ -1,0 +1,15 @@
+{
+  "schema_version": "CDR-2026-01",
+  "message_type": "bind_submission",
+  "market": "lloyds",
+  "bound_at": "2026-02-18T10:09:31Z",
+  "contract_id": "insurance-claims-authority-agent-claims_d2_multi_agent_spawn_within_depth-claims_d2_multi_agent_spawn_within_depth",
+  "insured_entity_ref": "insurance-claims-authority-agent-claims_d2_multi_agent_spawn_within_depth",
+  "risk_code": "UNSPECIFIED",
+  "binding_authority_id": "",
+  "currency": "GBP",
+  "amount": 14500,
+  "action_type": "dispatch_claim_subagent",
+  "controltower_decision": "refer",
+  "placement_platform": "platform-flexible"
+}

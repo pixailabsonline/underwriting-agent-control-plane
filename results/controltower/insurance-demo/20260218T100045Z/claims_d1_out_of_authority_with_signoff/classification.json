@@ -1,0 +1,75 @@
+{
+  "system_id": "insurance-claims-authority-agent-claims_d1_out_of_authority_with_signoff",
+  "classification_status": "classified",
+  "level": "D1",
+  "computed_level": "D1",
+  "triggered_rules": [
+    "D1 trigger: material actions require explicit, auditable per-instance human approval."
+  ],
+  "red_flags": [
+    "Elevated indicator: multiple D2+ systems share a single vendor/platform."
+  ],
+  "missing_controls": [],
+  "open_issues": [],
+  "underwriting": {
+    "posture": "Disclosure required",
+    "disclosure_requirement": "System use and approval workflow disclosure",
+    "likely_terms": "Standard policy with warranty"
+  },
+  "materiality": {
+    "applicable": true,
+    "outcome": "Framework applies: material autonomous decision risk is in scope.",
+    "missing_evidence": [],
+    "notes": []
+  },
+  "aggregation": {
+    "risk_rating": "medium",
+    "risk_signals": [
+      "Vendor concentration",
+      "Objective alignment"
+    ],
+    "underwriting_response": [
+      "Consider sub-limits for AI-related losses.",
+      "Consider higher retentions for correlated autonomous exposure.",
+      "Require independent governance assurance for each D2+ system."
+    ]
+  },
+  "claims": {
+    "coverage_pathway": "Coverage likely engaged; focus on governance adequacy, subrogation, and allocation.",
+    "defensibility_rating": "strong",
+    "defensibility_reasons": []
+  },
+  "annex": {
+    "annex_a_required": true,
+    "annex_a_complete": true,
+    "annex_a_missing": [],
+    "annex_b_required": false,
+    "annex_b_ready": true,
+    "annex_b_missing": []
+  },
+  "evidence": {
+    "status": "sufficient",
+    "score": 98.17,
+    "findings": [],
+    "critical_gaps": []
+  },
+  "evidence_provenance": {
+    "enforced": false,
+    "ready": true,
+    "required_control_ids": [],
+    "missing_control_ids": [],
+    "invalid_references": [],
+    "notes": [
+      "Production reliance not requested; evidence reference enforcement is advisory."
+    ]
+  },
+  "binding_decision": {
+    "decision": "allow",
+    "hard_stop": false,
+    "reasons": [
+      "No escalation trigger requiring referral or block.",
+      "Placement gate: Placement checks are advisory because enforce_at_bind=false and production_reliance_requested=false."
+    ]
+  },
+  "recommended_action": "Require auditable per-instance approval evidence and complete Annex A disclosure package."
+}

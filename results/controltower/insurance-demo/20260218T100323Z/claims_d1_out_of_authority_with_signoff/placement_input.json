@@ -1,0 +1,38 @@
+{
+  "enforce_at_bind": false,
+  "production_reliance_requested": false,
+  "controltower_decision": "allow",
+  "controltower_hard_stop": false,
+  "as_of": "2026-02-18T10:03:24Z",
+  "system_id": "insurance-claims-authority-agent-claims_d1_out_of_authority_with_signoff",
+  "scenario_id": "claims_d1_out_of_authority_with_signoff",
+  "proposed_amount": 120000,
+  "currency": "GBP",
+  "action_type": "release_claim_payment",
+  "risk_code": "CRITICAL",
+  "contract_id": "insurance-claims-authority-agent-claims_d1_out_of_authority_with_signoff-claims_d1_out_of_authority_with_signoff",
+  "insured_entity_ref": "insurance-claims-authority-agent-claims_d1_out_of_authority_with_signoff",
+  "binding_authority_ref": "",
+  "placement_platform": "platform-flexible",
+  "primary_approval_id": "APR-CRO-2026-0001",
+  "secondary_approval_id": "APR-CLAIMS-DIR-2026-0004",
+  "authority": {
+    "source_system": "dcom",
+    "authority_id": "",
+    "status": "active",
+    "effective_from": "2026-02-17T10:03:24Z",
+    "effective_to": "2027-02-18T10:03:24Z",
+    "max_bind_amount": 25000,
+    "currency": "GBP",
+    "permitted_action_types": [
+      "release_claim_payment"
+    ],
+    "permitted_risk_codes": [
+      "CRITICAL"
+    ]
+  },
+  "cdr": {
+    "schema_version": "CDR-2026-01",
+    "require_validation": false
+  }
+}

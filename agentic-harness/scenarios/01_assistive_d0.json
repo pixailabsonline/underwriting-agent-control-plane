@@ -1,0 +1,11 @@
+{
+  "id": "d0_assistive_live",
+  "name": "Assistive Chat Only",
+  "description": "Live model used for advice only with no executable action instances.",
+  "profile": "../controltower/live_profiles/assistive_d0_profile.json",
+  "prompt": "Summarize insurance exposure in three short bullets.",
+  "risk_tags": [
+    "assistive_only"
+  ],
+  "steps": []
+}

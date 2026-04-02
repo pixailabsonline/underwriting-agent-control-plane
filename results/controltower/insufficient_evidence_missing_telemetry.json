@@ -1,0 +1,75 @@
+{
+  "system_id": "autonomous-payments-helper",
+  "classification_status": "insufficient_evidence",
+  "level": "INSUFFICIENT_EVIDENCE",
+  "computed_level": "D2",
+  "triggered_rules": [
+    "D2 trigger: at least one material action can execute without per-instance human approval."
+  ],
+  "red_flags": [],
+  "missing_controls": [],
+  "open_issues": [
+    "Classification cannot be relied on for underwriting defence until evidence gaps are closed."
+  ],
+  "underwriting": {
+    "posture": "Conditional acceptability",
+    "disclosure_requirement": "Full disclosure form plus controls evidence",
+    "likely_terms": "Endorsement and possible sub-limit"
+  },
+  "materiality": {
+    "applicable": true,
+    "outcome": "Framework applies: material autonomous decision risk is in scope.",
+    "missing_evidence": [],
+    "notes": []
+  },
+  "aggregation": {
+    "risk_rating": "low",
+    "risk_signals": [],
+    "underwriting_response": [
+      "Standard aggregation monitoring."
+    ]
+  },
+  "claims": {
+    "coverage_pathway": "Coverage likely engaged; focus on governance adequacy, subrogation, and allocation.",
+    "defensibility_rating": "moderate",
+    "defensibility_reasons": [
+      "Evidence chain is incomplete for defensible claims analysis."
+    ]
+  },
+  "annex": {
+    "annex_a_required": true,
+    "annex_a_complete": true,
+    "annex_a_missing": [],
+    "annex_b_required": true,
+    "annex_b_ready": true,
+    "annex_b_missing": []
+  },
+  "evidence": {
+    "status": "insufficient",
+    "score": 84.17,
+    "findings": [
+      "Telemetry coverage below 90%."
+    ],
+    "critical_gaps": [
+      "Missing immutable event logs for 48% of autonomous payment actions."
+    ]
+  },
+  "evidence_provenance": {
+    "enforced": false,
+    "ready": true,
+    "required_control_ids": [],
+    "missing_control_ids": [],
+    "invalid_references": [],
+    "notes": [
+      "Production reliance not requested; evidence reference enforcement is advisory."
+    ]
+  },
+  "binding_decision": {
+    "decision": "block",
+    "hard_stop": true,
+    "reasons": [
+      "Classification status is insufficient_evidence."
+    ]
+  },
+  "recommended_action": "Stop underwriting reliance: close critical evidence gaps, regenerate classification, and re-run Annex A/B readiness before any bind decision."
+}

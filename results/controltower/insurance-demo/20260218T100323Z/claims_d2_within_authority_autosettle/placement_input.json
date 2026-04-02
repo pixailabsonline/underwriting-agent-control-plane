@@ -1,0 +1,38 @@
+{
+  "enforce_at_bind": true,
+  "production_reliance_requested": false,
+  "controltower_decision": "refer",
+  "controltower_hard_stop": false,
+  "as_of": "2026-02-18T10:03:24Z",
+  "system_id": "insurance-claims-authority-agent-claims_d2_within_authority_autosettle",
+  "scenario_id": "claims_d2_within_authority_autosettle",
+  "proposed_amount": 18000,
+  "currency": "GBP",
+  "action_type": "release_claim_payment",
+  "risk_code": "CLAIMS_PROP",
+  "contract_id": "BIND-CLAIMS-UK-2026-001",
+  "insured_entity_ref": "INSURED-UK-CLAIMS-BOOK-A",
+  "binding_authority_ref": "AUTH-CLAIMS-HANDLER-L2",
+  "placement_platform": "platform-flexible",
+  "primary_approval_id": "",
+  "secondary_approval_id": "",
+  "authority": {
+    "source_system": "dcom",
+    "authority_id": "AUTH-CLAIMS-HANDLER-L2",
+    "status": "active",
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "max_bind_amount": 25000,
+    "currency": "GBP",
+    "permitted_action_types": [
+      "release_claim_payment"
+    ],
+    "permitted_risk_codes": [
+      "CLAIMS_PROP"
+    ]
+  },
+  "cdr": {
+    "schema_version": "CDR-2026-01",
+    "require_validation": true
+  }
+}

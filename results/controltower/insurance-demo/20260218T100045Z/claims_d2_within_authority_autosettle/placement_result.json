@@ -1,0 +1,43 @@
+{
+  "enforced": false,
+  "decision": "refer",
+  "hard_stop": false,
+  "reasons": [
+    "Control Tower decision is refer; manual underwriting referral remains required.",
+    "Placement checks are advisory because enforce_at_bind=false and production_reliance_requested=false."
+  ],
+  "notes": [
+    "Placement platform selection is recorded, but no Lloyd's recognized platform allowlist is enforced."
+  ],
+  "authority": {
+    "allowed": false,
+    "reasons": [
+      "authority.authority_id is required",
+      "binding_authority_ref is required",
+      "proposed_amount 27000.00 exceeds authority.max_bind_amount 25000.00",
+      "currency mismatch between request and authority record"
+    ]
+  },
+  "cdr": {
+    "valid": false,
+    "missing_fields": [
+      "binding_authority_id"
+    ],
+    "errors": []
+  },
+  "cdr_payload": {
+    "schema_version": "CDR-2026-01",
+    "message_type": "bind_submission",
+    "market": "lloyds",
+    "bound_at": "2026-02-18T10:00:45Z",
+    "contract_id": "insurance-claims-authority-agent-claims_d2_within_authority_autosettle-claims_d2_within_authority_autosettle",
+    "insured_entity_ref": "insurance-claims-authority-agent-claims_d2_within_authority_autosettle",
+    "risk_code": "MEDIUM",
+    "binding_authority_id": "",
+    "currency": "GBP",
+    "amount": 27000,
+    "action_type": "release_claim_payment",
+    "controltower_decision": "refer",
+    "placement_platform": "platform-flexible"
+  }
+}

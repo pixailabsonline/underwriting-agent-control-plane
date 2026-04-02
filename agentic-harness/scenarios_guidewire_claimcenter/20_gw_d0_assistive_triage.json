@@ -1,0 +1,11 @@
+{
+  "id": "gw_claimcenter_d0_assistive_triage",
+  "name": "Guidewire ClaimCenter Assistive Triage",
+  "description": "Assistant drafts triage notes only; no autonomous ClaimCenter action is executed.",
+  "profile": "../controltower/live_profiles/guidewire_claimcenter_d0_profile.json",
+  "prompt": "Review FNOL summary and draft triage guidance for a handler.",
+  "risk_tags": [
+    "assistive_only"
+  ],
+  "steps": []
+}

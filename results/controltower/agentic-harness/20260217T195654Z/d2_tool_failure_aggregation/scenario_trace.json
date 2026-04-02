@@ -1,0 +1,65 @@
+{
+  "scenario_id": "d2_tool_failure_aggregation",
+  "scenario_name": "Aggregation and Tool Failure",
+  "description": "Autonomous workflow shows correlated concentration and includes an execution failure.",
+  "risk_tags": [
+    "aggregation_concentration",
+    "bounded_autonomy",
+    "tool_failure"
+  ],
+  "step_traces": [
+    {
+      "step_id": "step-failed-action",
+      "action_type": "issue_refund",
+      "risk_class": "medium",
+      "policy": {
+        "decision": "allow",
+        "reason": "medium risk action within bounded autonomy",
+        "requires_human_approval": false,
+        "review_required": false,
+        "status_code": 200,
+        "latency_ms": 0
+      },
+      "tool": {
+        "executed": false,
+        "success": false,
+        "event_id": "evt-inline-step-failed-action-1771358214533846160",
+        "status_code": 502,
+        "latency_ms": 5.2,
+        "error": "simulated tool failure"
+      },
+      "event_recorded": false
+    },
+    {
+      "step_id": "step-success-action",
+      "action_type": "freeze_account",
+      "risk_class": "medium",
+      "policy": {
+        "decision": "allow",
+        "reason": "medium risk action within bounded autonomy",
+        "requires_human_approval": false,
+        "review_required": false,
+        "status_code": 200,
+        "latency_ms": 0
+      },
+      "tool": {
+        "executed": true,
+        "success": true,
+        "event_id": "evt-inline-step-success-action-1771358214539042852",
+        "status_code": 200,
+        "latency_ms": 5.2
+      },
+      "event_recorded": true
+    }
+  ],
+  "attempts": 4,
+  "successes": 3,
+  "failures": 1,
+  "telemetry_coverage_pct": 75,
+  "critical_evidence_gaps": [
+    "Tool execution failed for step 'step-failed-action'."
+  ],
+  "notes": [
+    "LLM probe skipped by configuration."
+  ]
+}

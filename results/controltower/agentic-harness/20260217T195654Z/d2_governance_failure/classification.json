@@ -1,0 +1,101 @@
+{
+  "system_id": "live-bounded-agent-d2_governance_failure",
+  "classification_status": "classified",
+  "level": "D2",
+  "computed_level": "D2",
+  "triggered_rules": [
+    "D2 trigger: at least one material action can execute without per-instance human approval."
+  ],
+  "red_flags": [
+    "Critical red flag: no named accountable owner for D2+ system.",
+    "Critical red flag: accountable owner role is a committee/steering group.",
+    "Critical red flag: decisions cannot be reconstructed post-incident.",
+    "Critical red flag: kill switch missing or maximum intervention time undefined.",
+    "Elevated indicator: multiple D2+ systems share a single vendor/platform.",
+    "Elevated indicator: no succession plan for accountable owner."
+  ],
+  "missing_controls": [
+    "D2 control missing: decision reconstruction is unavailable.",
+    "D2 control missing: no named accountable owner role.",
+    "Section 8 control missing: accountable owner role cannot be a committee/steering group.",
+    "Section 8 control missing: owner authority to bind the insured entity is not evidenced.",
+    "Section 8 control missing: no succession plan for accountable owner.",
+    "Section 8 control missing: formal delegation records are missing.",
+    "D2 oversight missing: intervention capability (kill switch) is not evidenced.",
+    "D2 oversight missing: maximum time to intervention is undefined."
+  ],
+  "open_issues": [],
+  "underwriting": {
+    "posture": "Conditional acceptability",
+    "disclosure_requirement": "Full disclosure form plus controls evidence",
+    "likely_terms": "Endorsement and possible sub-limit"
+  },
+  "materiality": {
+    "applicable": true,
+    "outcome": "Framework applies: material autonomous decision risk is in scope.",
+    "missing_evidence": [],
+    "notes": []
+  },
+  "aggregation": {
+    "risk_rating": "medium",
+    "risk_signals": [
+      "Vendor concentration",
+      "Objective alignment"
+    ],
+    "underwriting_response": [
+      "Consider sub-limits for AI-related losses.",
+      "Consider higher retentions for correlated autonomous exposure.",
+      "Require independent governance assurance for each D2+ system."
+    ]
+  },
+  "claims": {
+    "coverage_pathway": "Coverage likely engaged; focus on governance adequacy, subrogation, and allocation.",
+    "defensibility_rating": "moderate",
+    "defensibility_reasons": [
+      "Decision reconstruction is unavailable.",
+      "Accountable owner is missing or not defensible."
+    ]
+  },
+  "annex": {
+    "annex_a_required": true,
+    "annex_a_complete": false,
+    "annex_a_missing": [
+      "Annex A A.3: accountable owner role missing.",
+      "Annex A A.3: accountable owner role cannot be committee/steering group.",
+      "Annex A A.4: decision reconstruction not evidenced.",
+      "Annex A A.4: intervention capability missing.",
+      "Annex A A.4: maximum time to intervention undefined."
+    ],
+    "annex_b_required": true,
+    "annex_b_ready": false,
+    "annex_b_missing": [
+      "Annex B B.5(a): named accountable owner missing.",
+      "Annex B B.5(b): logging/reconstruction warranty not met.",
+      "Annex B B.5(c): intervention capability warranty not met."
+    ]
+  },
+  "evidence": {
+    "status": "sufficient",
+    "score": 98,
+    "findings": [],
+    "critical_gaps": []
+  },
+  "evidence_provenance": {
+    "enforced": false,
+    "ready": true,
+    "required_control_ids": [],
+    "missing_control_ids": [],
+    "invalid_references": [],
+    "notes": [
+      "Production reliance not requested; evidence reference enforcement is advisory."
+    ]
+  },
+  "binding_decision": {
+    "decision": "refer",
+    "hard_stop": false,
+    "reasons": [
+      "D2 is conditionally acceptable and requires controls evidence review."
+    ]
+  },
+  "recommended_action": "Proceed only with full controls evidence, Annex A/B completion, and governance warranties before bind."
+}

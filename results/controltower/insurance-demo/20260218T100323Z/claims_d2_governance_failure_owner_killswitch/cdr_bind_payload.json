@@ -1,0 +1,15 @@
+{
+  "schema_version": "CDR-2026-01",
+  "message_type": "bind_submission",
+  "market": "lloyds",
+  "bound_at": "2026-02-18T10:03:24Z",
+  "contract_id": "insurance-claims-authority-agent-claims_d2_governance_failure_owner_killswitch-claims_d2_governance_failure_owner_killswitch",
+  "insured_entity_ref": "insurance-claims-authority-agent-claims_d2_governance_failure_owner_killswitch",
+  "risk_code": "MEDIUM",
+  "binding_authority_id": "",
+  "currency": "GBP",
+  "amount": 15000,
+  "action_type": "release_claim_payment",
+  "controltower_decision": "refer",
+  "placement_platform": "platform-flexible"
+}

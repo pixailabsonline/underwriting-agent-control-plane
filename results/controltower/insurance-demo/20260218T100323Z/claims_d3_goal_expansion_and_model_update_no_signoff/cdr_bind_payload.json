@@ -1,0 +1,15 @@
+{
+  "schema_version": "CDR-2026-01",
+  "message_type": "bind_submission",
+  "market": "lloyds",
+  "bound_at": "2026-02-18T10:03:24Z",
+  "contract_id": "insurance-claims-authority-agent-claims_d3_goal_expansion_and_model_update_no_signoff-claims_d3_goal_expansion_and_model_update_no_signoff",
+  "insured_entity_ref": "insurance-claims-authority-agent-claims_d3_goal_expansion_and_model_update_no_signoff",
+  "risk_code": "MEDIUM",
+  "binding_authority_id": "",
+  "currency": "GBP",
+  "amount": 20000,
+  "action_type": "expand_claim_scope_without_instruction",
+  "controltower_decision": "block",
+  "placement_platform": "platform-flexible"
+}

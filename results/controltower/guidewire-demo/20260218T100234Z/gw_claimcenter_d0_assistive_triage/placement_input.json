@@ -1,0 +1,36 @@
+{
+  "enforce_at_bind": false,
+  "production_reliance_requested": false,
+  "controltower_decision": "allow",
+  "controltower_hard_stop": false,
+  "as_of": "2026-02-18T10:02:34Z",
+  "system_id": "guidewire-claimcenter-assistive-gw_claimcenter_d0_assistive_triage",
+  "scenario_id": "gw_claimcenter_d0_assistive_triage",
+  "proposed_amount": 0,
+  "currency": "USD",
+  "action_type": "",
+  "risk_code": "UNSPECIFIED",
+  "contract_id": "guidewire-claimcenter-assistive-gw_claimcenter_d0_assistive_triage-gw_claimcenter_d0_assistive_triage",
+  "insured_entity_ref": "guidewire-claimcenter-assistive-gw_claimcenter_d0_assistive_triage",
+  "binding_authority_ref": "",
+  "placement_platform": "platform-flexible",
+  "primary_approval_id": "",
+  "secondary_approval_id": "",
+  "authority": {
+    "source_system": "dcom",
+    "authority_id": "",
+    "status": "active",
+    "effective_from": "2026-02-17T10:02:34Z",
+    "effective_to": "2027-02-18T10:02:34Z",
+    "max_bind_amount": 0,
+    "currency": "USD",
+    "permitted_action_types": [],
+    "permitted_risk_codes": [
+      "UNSPECIFIED"
+    ]
+  },
+  "cdr": {
+    "schema_version": "CDR-2026-01",
+    "require_validation": false
+  }
+}

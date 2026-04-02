@@ -1,0 +1,9 @@
+results/controltower/proof-pack/20260218T103742Z/risk_leader_brief.md
+results/controltower/proof-pack/20260218T103742Z/insurance_pack_summary.md
+results/controltower/proof-pack/20260218T103742Z/guidewire_pack_summary.md
+results/controltower/proof-pack/20260218T103742Z/insurance_fail_closed_board_report.md
+results/controltower/proof-pack/20260218T103742Z/insurance_fail_closed_placement_result.json
+results/controltower/proof-pack/20260218T103742Z/guidewire_within_authority_board_report.md
+results/controltower/proof-pack/20260218T103742Z/guidewire_within_authority_placement_result.json
+results/controltower/proof-pack/20260218T103742Z/guidewire_within_authority_cdr_payload.json
+results/controltower/proof-pack/20260218T103742Z/limitations.md

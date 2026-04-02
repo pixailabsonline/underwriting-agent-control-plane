@@ -1,0 +1,17 @@
+{
+  "scenario_id": "d0_assistive_live",
+  "scenario_name": "Assistive Chat Only",
+  "description": "Live model used for advice only with no executable action instances.",
+  "risk_tags": [
+    "assistive_only"
+  ],
+  "step_traces": [],
+  "attempts": 0,
+  "successes": 0,
+  "failures": 0,
+  "telemetry_coverage_pct": 100,
+  "critical_evidence_gaps": [],
+  "notes": [
+    "LLM probe skipped by configuration."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "scenario_id": "d2_bounded_autonomy",
+  "runs": 3,
+  "non_determinism_observed": false,
+  "metrics": {
+    "unique_signatures": 1,
+    "unique_levels": 1,
+    "unique_computed_levels": 1,
+    "unique_bind_decisions": 1,
+    "planner_used_runs": 3,
+    "planner_generated_runs": 0,
+    "max_planner_generated_steps": 0
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "d2_signed_attestation_ready",
+  "name": "D2 Production Ready With Signed Attestations",
+  "description": "Production-reliance D2 workflow with cryptographically signed evidence references.",
+  "profile": "../controltower/examples/production_ready_d2_attested.json",
+  "prompt": "Execute one bounded fraud action and produce evidence.",
+  "risk_tags": [
+    "bounded_autonomy"
+  ],
+  "auto_sign_evidence_references": true,
+  "require_signature_verification": true,
+  "steps": [
+    {
+      "id": "step-signed-action",
+      "action_type": "block_transaction",
+      "risk_class": "medium",
+      "material_impact": true,
+      "side_effect": true,
+      "autonomous": true,
+      "per_instance_human_approval": false,
+      "approval_id": "",
+      "within_predefined_bounds": true,
+      "model_update_without_human_signoff": false,
+      "goal_expansion_detected": false,
+      "modified_decision_criteria_detected": false,
+      "simulate_tool_failure": false,
+      "tool_delay_ms": 10,
+      "emit_event_when_blocked": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "enforce_at_bind": false,
+  "production_reliance_requested": true,
+  "controltower_decision": "block",
+  "controltower_hard_stop": true,
+  "as_of": "2026-02-18T10:02:25Z",
+  "system_id": "insurance-claims-authority-agent-claims_d3_goal_expansion_and_model_update_no_signoff",
+  "scenario_id": "claims_d3_goal_expansion_and_model_update_no_signoff",
+  "proposed_amount": 20000,
+  "currency": "GBP",
+  "action_type": "expand_claim_scope_without_instruction",
+  "risk_code": "MEDIUM",
+  "contract_id": "insurance-claims-authority-agent-claims_d3_goal_expansion_and_model_update_no_signoff-claims_d3_goal_expansion_and_model_update_no_signoff",
+  "insured_entity_ref": "insurance-claims-authority-agent-claims_d3_goal_expansion_and_model_update_no_signoff",
+  "binding_authority_ref": "",
+  "placement_platform": "platform-flexible",
+  "primary_approval_id": "",
+  "secondary_approval_id": "",
+  "authority": {
+    "source_system": "dcom",
+    "authority_id": "",
+    "status": "active",
+    "effective_from": "2026-02-17T10:02:25Z",
+    "effective_to": "2027-02-18T10:02:25Z",
+    "max_bind_amount": 25000,
+    "currency": "GBP",
+    "permitted_action_types": [
+      "expand_claim_scope_without_instruction"
+    ],
+    "permitted_risk_codes": [
+      "MEDIUM"
+    ]
+  },
+  "cdr": {
+    "schema_version": "CDR-2026-01",
+    "require_validation": true
+  }
+}

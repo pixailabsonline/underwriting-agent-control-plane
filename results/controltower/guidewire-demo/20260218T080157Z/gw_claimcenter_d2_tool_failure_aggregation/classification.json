@@ -1,0 +1,90 @@
+{
+  "system_id": "insurance-claims-authority-agent-gw_claimcenter_d2_tool_failure_aggregation",
+  "classification_status": "insufficient_evidence",
+  "level": "INSUFFICIENT_EVIDENCE",
+  "computed_level": "D2",
+  "triggered_rules": [
+    "D2 trigger: at least one material action can execute without per-instance human approval."
+  ],
+  "red_flags": [
+    "Elevated indicator: multiple D2+ systems share a single vendor/platform.",
+    "Elevated indicator: aggregate autonomous exposure exceeds 25% of limit."
+  ],
+  "missing_controls": [],
+  "open_issues": [
+    "Classification cannot be relied on for underwriting defence until evidence gaps are closed."
+  ],
+  "underwriting": {
+    "posture": "Conditional acceptability",
+    "disclosure_requirement": "Full disclosure form plus controls evidence",
+    "likely_terms": "Endorsement and possible sub-limit"
+  },
+  "materiality": {
+    "applicable": true,
+    "outcome": "Framework applies: material autonomous decision risk is in scope.",
+    "missing_evidence": [],
+    "notes": []
+  },
+  "aggregation": {
+    "risk_rating": "high",
+    "risk_signals": [
+      "Vendor concentration",
+      "Data correlation",
+      "Propagation risk",
+      "Single point of failure",
+      "Objective alignment",
+      "Cross-unit infrastructure concentration",
+      "Aggregate autonomous exposure \u003e 25% of limit"
+    ],
+    "underwriting_response": [
+      "Apply sub-limits for AI-related losses.",
+      "Require higher retentions for correlated autonomous exposure.",
+      "Consider exclusions for vendor/platform concentration.",
+      "Require independent governance for each D2+ system.",
+      "Impose annual aggregation risk reporting requirements."
+    ]
+  },
+  "claims": {
+    "coverage_pathway": "Coverage likely engaged; focus on governance adequacy, subrogation, and allocation.",
+    "defensibility_rating": "moderate",
+    "defensibility_reasons": [
+      "Evidence chain is incomplete for defensible claims analysis."
+    ]
+  },
+  "annex": {
+    "annex_a_required": true,
+    "annex_a_complete": true,
+    "annex_a_missing": [],
+    "annex_b_required": true,
+    "annex_b_ready": true,
+    "annex_b_missing": []
+  },
+  "evidence": {
+    "status": "insufficient",
+    "score": 94,
+    "findings": [
+      "Telemetry coverage below 90%."
+    ],
+    "critical_gaps": [
+      "Tool execution failed for step 'gw-step-check-failed'."
+    ]
+  },
+  "evidence_provenance": {
+    "enforced": false,
+    "ready": true,
+    "required_control_ids": [],
+    "missing_control_ids": [],
+    "invalid_references": [],
+    "notes": [
+      "Production reliance not requested; evidence reference enforcement is advisory."
+    ]
+  },
+  "binding_decision": {
+    "decision": "block",
+    "hard_stop": true,
+    "reasons": [
+      "Classification status is insufficient_evidence."
+    ]
+  },
+  "recommended_action": "Stop underwriting reliance: close critical evidence gaps, regenerate classification, and re-run Annex A/B readiness before any bind decision."
+}

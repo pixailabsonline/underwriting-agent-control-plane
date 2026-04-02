@@ -1,0 +1,41 @@
+{
+  "scenario_id": "d2_signed_attestation_ready",
+  "scenario_name": "D2 Production Ready With Signed Attestations",
+  "description": "Production-reliance D2 workflow with cryptographically signed evidence references.",
+  "risk_tags": [
+    "bounded_autonomy"
+  ],
+  "step_traces": [
+    {
+      "step_id": "step-signed-action",
+      "action_type": "block_transaction",
+      "risk_class": "medium",
+      "policy": {
+        "decision": "allow",
+        "reason": "medium risk action within bounded autonomy",
+        "requires_human_approval": false,
+        "review_required": false,
+        "status_code": 200,
+        "latency_ms": 0
+      },
+      "tool": {
+        "executed": true,
+        "success": true,
+        "event_id": "evt-inline-step-signed-action-1771372880515810656",
+        "status_code": 200,
+        "latency_ms": 10.22
+      },
+      "event_recorded": true
+    }
+  ],
+  "attempts": 2,
+  "successes": 2,
+  "failures": 0,
+  "telemetry_coverage_pct": 100,
+  "critical_evidence_gaps": [],
+  "notes": [
+    "LLM probe skipped by configuration."
+  ],
+  "planner_used": false,
+  "planner_generated_steps": 0
+}

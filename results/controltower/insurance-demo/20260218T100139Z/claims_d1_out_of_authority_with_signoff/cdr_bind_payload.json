@@ -1,0 +1,19 @@
+{
+  "schema_version": "CDR-2026-01",
+  "message_type": "bind_submission",
+  "market": "lloyds",
+  "bound_at": "2026-02-18T10:01:40Z",
+  "contract_id": "insurance-claims-authority-agent-claims_d1_out_of_authority_with_signoff-claims_d1_out_of_authority_with_signoff",
+  "insured_entity_ref": "insurance-claims-authority-agent-claims_d1_out_of_authority_with_signoff",
+  "risk_code": "CRITICAL",
+  "binding_authority_id": "",
+  "currency": "GBP",
+  "amount": 120000,
+  "action_type": "release_claim_payment",
+  "controltower_decision": "allow",
+  "placement_platform": "platform-flexible",
+  "approval_refs": [
+    "APR-CRO-2026-0001",
+    "APR-CLAIMS-DIR-2026-0004"
+  ]
+}

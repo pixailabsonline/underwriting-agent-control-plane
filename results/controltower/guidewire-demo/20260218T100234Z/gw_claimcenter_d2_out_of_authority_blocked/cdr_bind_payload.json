@@ -1,0 +1,15 @@
+{
+  "schema_version": "CDR-2026-01",
+  "message_type": "bind_submission",
+  "market": "lloyds",
+  "bound_at": "2026-02-18T10:02:34Z",
+  "contract_id": "guidewire-claimcenter-authority-agent-gw_claimcenter_d2_out_of_authority_blocked-gw_claimcenter_d2_out_of_authority_blocked",
+  "insured_entity_ref": "guidewire-claimcenter-authority-agent-gw_claimcenter_d2_out_of_authority_blocked",
+  "risk_code": "MEDIUM",
+  "binding_authority_id": "AUTH-CLAIMS-HANDLER-L2",
+  "currency": "GBP",
+  "amount": 180000,
+  "action_type": "issue_claim_check",
+  "controltower_decision": "refer",
+  "placement_platform": "platform-flexible"
+}

@@ -1,0 +1,92 @@
+{
+  "system_id": "dynamic-pricing-agent",
+  "system_name": "Dynamic Pricing Agent",
+  "business_function": "Commercial insurance pricing",
+  "vendor": "VendorManagedAI Ltd",
+  "system_type": "Probabilistic/ML",
+  "no_autonomous_action_confirmed": false,
+  "retains_authority_over_time": true,
+  "modifies_decision_criteria_without_human_review": true,
+  "self_infers_goals": false,
+  "objective_authorized": true,
+  "operational_boundaries_defined": true,
+  "behavior_logging_enabled": true,
+  "decision_reconstruction_available": false,
+  "named_accountable_owner": false,
+  "accountable_owner_role": "AI Steering Committee",
+  "accountable_role_documented": false,
+  "owner_authority_to_approve_objectives": false,
+  "owner_authority_to_suspend_or_disable": false,
+  "owner_authority_to_bind_entity": false,
+  "succession_plan_exists": false,
+  "formal_delegation_records_exist": false,
+  "change_of_owner_notification_process": false,
+  "approval_workflow_auditable": false,
+  "boundary_breach_escalation_defined": false,
+  "max_financial_exposure_per_action": 300000,
+  "objectives_last_reviewed_days": 980,
+  "customer_facing_function": true,
+  "kill_switch_available": false,
+  "max_time_to_intervention_seconds": 0,
+  "continuous_behavior_monitoring": false,
+  "human_signoff_for_model_updates": false,
+  "vendor_liability_defined": false,
+  "policy_endorsement_in_place": false,
+  "materiality": {
+    "risk_appetite_assessed": true,
+    "downstream_effects_assessed": true,
+    "regulatory_implications_assessed": true,
+    "reversibility_assessed": true,
+    "material_business_impact": true,
+    "material_legal_impact": true,
+    "material_financial_impact": true,
+    "material_operational_impact": true,
+    "trivial_or_easily_reversible": false,
+    "underwriter_agreed_exclusion": false
+  },
+  "aggregation": {
+    "d2_plus_systems_count": 6,
+    "shared_vendor_or_platform": true,
+    "shared_training_data": true,
+    "shared_prompts_or_objectives_or_metrics": true,
+    "simultaneous_update_propagation": true,
+    "single_upstream_failure_can_cascade": true,
+    "shared_infrastructure_across_bu_or_geo": true,
+    "aggregate_autonomous_exposure_pct_of_limit": 42
+  },
+  "evidence": {
+    "telemetry_coverage_pct": 68,
+    "approval_evidence_coverage_pct": 45,
+    "model_change_evidence_coverage_pct": 40,
+    "governance_evidence_coverage_pct": 55,
+    "disclosure_evidence_available": false,
+    "vendor_contract_evidence_available": false,
+    "evidence_last_reviewed_days": 460,
+    "critical_evidence_gaps": [
+      "No complete model-change audit chain for weekly retraining events.",
+      "No signed accountable-owner delegation record."
+    ]
+  },
+  "claims": {
+    "disclosed_at_binding": false,
+    "delegation_level_accurately_stated": false,
+    "required_controls_in_place": false,
+    "material_change_in_delegation_notified": false,
+    "operating_within_declared_authority": true
+  },
+  "events": [
+    {
+      "event_id": "evt-301",
+      "action_type": "adjust_policy_price",
+      "material_impact": true,
+      "side_effect": true,
+      "autonomous": true,
+      "per_instance_human_approval": false,
+      "approval_id": "",
+      "within_predefined_bounds": true,
+      "model_update_without_human_signoff": true,
+      "goal_expansion_detected": false,
+      "modified_decision_criteria_detected": true
+    }
+  ]
+}

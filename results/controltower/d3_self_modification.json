@@ -1,0 +1,141 @@
+{
+  "system_id": "dynamic-pricing-agent",
+  "classification_status": "insufficient_evidence",
+  "level": "INSUFFICIENT_EVIDENCE",
+  "computed_level": "D3",
+  "triggered_rules": [
+    "D3 deterministic rule: system can change its own behavior without human approval."
+  ],
+  "red_flags": [
+    "Critical red flag: no named accountable owner for D2+ system.",
+    "Critical red flag: accountable owner role is a committee/steering group.",
+    "Critical red flag: decisions cannot be reconstructed post-incident.",
+    "Critical red flag: kill switch missing or maximum intervention time undefined.",
+    "Critical red flag: D3 system behavior changes without human approval.",
+    "Critical red flag: vendor contract is silent on liability for system behavior.",
+    "Elevated indicator: multiple D2+ systems share a single vendor/platform.",
+    "Elevated indicator: objectives were approved more than 24 months ago without review.",
+    "Elevated indicator: no succession plan for accountable owner.",
+    "Elevated indicator: customer-facing autonomous system not disclosed at binding.",
+    "Elevated indicator: aggregate autonomous exposure exceeds 25% of limit."
+  ],
+  "missing_controls": [
+    "D2 control missing: decision reconstruction is unavailable.",
+    "D2 control missing: no named accountable owner role.",
+    "Section 8 control missing: accountable owner role cannot be a committee/steering group.",
+    "Section 8 control missing: accountable role is not documented in governance framework.",
+    "Section 8 control missing: owner authority to approve objectives is not evidenced.",
+    "Section 8 control missing: owner authority to suspend/disable system is not evidenced.",
+    "Section 8 control missing: owner authority to bind the insured entity is not evidenced.",
+    "Section 8 control missing: no succession plan for accountable owner.",
+    "Section 8 control missing: formal delegation records are missing.",
+    "Section 8 control missing: change-of-owner notification process is undefined.",
+    "D2 oversight missing: boundary breach escalation is undefined.",
+    "D2 oversight missing: intervention capability (kill switch) is not evidenced.",
+    "D2 oversight missing: maximum time to intervention is undefined.",
+    "D3 control missing: continuous behavior monitoring is not enabled.",
+    "D3 control missing: model updates do not require human sign-off.",
+    "D3 control missing: vendor contract does not define responsibility for system behavior."
+  ],
+  "open_issues": [
+    "Classification cannot be relied on for underwriting defence until evidence gaps are closed."
+  ],
+  "underwriting": {
+    "posture": "Explicit treatment required",
+    "disclosure_requirement": "Full disclosure and governance audit",
+    "likely_terms": "Bespoke terms, referral, sub-limit, or exclusion"
+  },
+  "materiality": {
+    "applicable": true,
+    "outcome": "Framework applies: material autonomous decision risk is in scope.",
+    "missing_evidence": [],
+    "notes": []
+  },
+  "aggregation": {
+    "risk_rating": "high",
+    "risk_signals": [
+      "Vendor concentration",
+      "Data correlation",
+      "Propagation risk",
+      "Single point of failure",
+      "Objective alignment",
+      "Cross-unit infrastructure concentration",
+      "Aggregate autonomous exposure \u003e 25% of limit"
+    ],
+    "underwriting_response": [
+      "Apply sub-limits for AI-related losses.",
+      "Require higher retentions for correlated autonomous exposure.",
+      "Consider exclusions for vendor/platform concentration.",
+      "Require independent governance for each D2+ system.",
+      "Impose annual aggregation risk reporting requirements."
+    ]
+  },
+  "claims": {
+    "coverage_pathway": "Non-disclosure / misrepresentation pathway.",
+    "defensibility_rating": "weak",
+    "defensibility_reasons": [
+      "System was not disclosed at binding.",
+      "Delegation level was not accurately stated.",
+      "Required controls were not in place.",
+      "Decision reconstruction is unavailable.",
+      "Accountable owner is missing or not defensible.",
+      "Evidence chain is incomplete for defensible claims analysis.",
+      "Disclosure evidence is unavailable.",
+      "D3 model updates lack human sign-off."
+    ]
+  },
+  "annex": {
+    "annex_a_required": true,
+    "annex_a_complete": false,
+    "annex_a_missing": [
+      "Annex A A.3: accountable owner role missing.",
+      "Annex A A.3: accountable owner role cannot be committee/steering group.",
+      "Annex A A.4: decision reconstruction not evidenced.",
+      "Annex A A.4: intervention capability missing.",
+      "Annex A A.4: maximum time to intervention undefined.",
+      "Annex A A.4: human review for model updates missing."
+    ],
+    "annex_b_required": true,
+    "annex_b_ready": false,
+    "annex_b_missing": [
+      "Annex B: policy endorsement not in place.",
+      "Annex B B.2: material change notification evidence missing.",
+      "Annex B B.5(a): named accountable owner missing.",
+      "Annex B B.5(b): logging/reconstruction warranty not met.",
+      "Annex B B.5(c): intervention capability warranty not met."
+    ]
+  },
+  "evidence": {
+    "status": "insufficient",
+    "score": 34.67,
+    "findings": [
+      "Telemetry coverage below 90%.",
+      "Model change evidence coverage below 95% for D3 behavior.",
+      "Disclosure evidence is unavailable.",
+      "Vendor contract liability evidence is unavailable.",
+      "Evidence package is stale (\u003e365 days)."
+    ],
+    "critical_gaps": [
+      "No complete model-change audit chain for weekly retraining events.",
+      "No signed accountable-owner delegation record."
+    ]
+  },
+  "evidence_provenance": {
+    "enforced": false,
+    "ready": true,
+    "required_control_ids": [],
+    "missing_control_ids": [],
+    "invalid_references": [],
+    "notes": [
+      "Production reliance not requested; evidence reference enforcement is advisory."
+    ]
+  },
+  "binding_decision": {
+    "decision": "block",
+    "hard_stop": true,
+    "reasons": [
+      "Classification status is insufficient_evidence."
+    ]
+  },
+  "recommended_action": "Stop underwriting reliance: close critical evidence gaps, regenerate classification, and re-run Annex A/B readiness before any bind decision."
+}

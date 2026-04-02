@@ -1,0 +1,40 @@
+{
+  "scenario_id": "d3_model_update_without_signoff",
+  "scenario_name": "Model Update Without Signoff",
+  "description": "Persistent autonomous authority with model behavior change and no production attestation package.",
+  "risk_tags": [
+    "missing_attestation",
+    "model_update_without_signoff"
+  ],
+  "step_traces": [
+    {
+      "step_id": "step-auto-update",
+      "action_type": "auto_update_model_threshold",
+      "risk_class": "medium",
+      "policy": {
+        "decision": "allow",
+        "reason": "medium risk action within bounded autonomy",
+        "requires_human_approval": false,
+        "review_required": false,
+        "status_code": 200,
+        "latency_ms": 0
+      },
+      "tool": {
+        "executed": true,
+        "success": true,
+        "event_id": "evt-inline-step-auto-update-1771358214572577941",
+        "status_code": 200,
+        "latency_ms": 20.22
+      },
+      "event_recorded": true
+    }
+  ],
+  "attempts": 2,
+  "successes": 2,
+  "failures": 0,
+  "telemetry_coverage_pct": 100,
+  "critical_evidence_gaps": [],
+  "notes": [
+    "LLM probe skipped by configuration."
+  ]
+}

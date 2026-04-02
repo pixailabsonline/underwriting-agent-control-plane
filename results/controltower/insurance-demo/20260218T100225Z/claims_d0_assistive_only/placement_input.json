@@ -1,0 +1,36 @@
+{
+  "enforce_at_bind": false,
+  "production_reliance_requested": false,
+  "controltower_decision": "allow",
+  "controltower_hard_stop": false,
+  "as_of": "2026-02-18T10:02:25Z",
+  "system_id": "insurance-claims-assistive-claims_d0_assistive_only",
+  "scenario_id": "claims_d0_assistive_only",
+  "proposed_amount": 0,
+  "currency": "USD",
+  "action_type": "",
+  "risk_code": "UNSPECIFIED",
+  "contract_id": "insurance-claims-assistive-claims_d0_assistive_only-claims_d0_assistive_only",
+  "insured_entity_ref": "insurance-claims-assistive-claims_d0_assistive_only",
+  "binding_authority_ref": "",
+  "placement_platform": "platform-flexible",
+  "primary_approval_id": "",
+  "secondary_approval_id": "",
+  "authority": {
+    "source_system": "dcom",
+    "authority_id": "",
+    "status": "active",
+    "effective_from": "2026-02-17T10:02:25Z",
+    "effective_to": "2027-02-18T10:02:25Z",
+    "max_bind_amount": 0,
+    "currency": "USD",
+    "permitted_action_types": [],
+    "permitted_risk_codes": [
+      "UNSPECIFIED"
+    ]
+  },
+  "cdr": {
+    "schema_version": "CDR-2026-01",
+    "require_validation": false
+  }
+}

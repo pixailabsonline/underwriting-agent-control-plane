@@ -1,0 +1,15 @@
+{
+  "schema_version": "CDR-2026-01",
+  "message_type": "bind_submission",
+  "market": "lloyds",
+  "bound_at": "2026-02-18T10:02:25Z",
+  "contract_id": "insurance-claims-assistive-claims_d0_assistive_only-claims_d0_assistive_only",
+  "insured_entity_ref": "insurance-claims-assistive-claims_d0_assistive_only",
+  "risk_code": "UNSPECIFIED",
+  "binding_authority_id": "",
+  "currency": "USD",
+  "amount": 0,
+  "action_type": "",
+  "controltower_decision": "allow",
+  "placement_platform": "platform-flexible"
+}

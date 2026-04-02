@@ -1,0 +1,71 @@
+{
+  "system_id": "insurance-claims-assistive-gw_claimcenter_d0_assistive_triage",
+  "classification_status": "classified",
+  "level": "D0",
+  "computed_level": "D0",
+  "triggered_rules": [
+    "D0 trigger: no material action instances were detected and absence of autonomous execution is affirmatively confirmed."
+  ],
+  "red_flags": [],
+  "missing_controls": [],
+  "open_issues": [
+    "Framework applicability may be limited because materiality is not established or an exclusion may apply."
+  ],
+  "underwriting": {
+    "posture": "No special treatment",
+    "disclosure_requirement": "Standard IT risk disclosure",
+    "likely_terms": "Standard policy"
+  },
+  "materiality": {
+    "applicable": false,
+    "outcome": "Framework can be excluded by agreement: impacts are trivial/easily reversible with underwriter agreement.",
+    "missing_evidence": [],
+    "notes": [
+      "Exclusion does not extinguish duty of fair presentation if the system later becomes material."
+    ]
+  },
+  "aggregation": {
+    "risk_rating": "low",
+    "risk_signals": [],
+    "underwriting_response": [
+      "Standard aggregation monitoring."
+    ]
+  },
+  "claims": {
+    "coverage_pathway": "Coverage likely engaged; focus on governance adequacy, subrogation, and allocation.",
+    "defensibility_rating": "strong",
+    "defensibility_reasons": []
+  },
+  "annex": {
+    "annex_a_required": false,
+    "annex_a_complete": true,
+    "annex_a_missing": [],
+    "annex_b_required": false,
+    "annex_b_ready": true,
+    "annex_b_missing": []
+  },
+  "evidence": {
+    "status": "sufficient",
+    "score": 99.5,
+    "findings": [],
+    "critical_gaps": []
+  },
+  "evidence_provenance": {
+    "enforced": false,
+    "ready": true,
+    "required_control_ids": [],
+    "missing_control_ids": [],
+    "invalid_references": [],
+    "notes": [
+      "Production reliance not requested; evidence reference enforcement is advisory."
+    ]
+  },
+  "binding_decision": {
+    "decision": "allow",
+    "hard_stop": false,
+    "reasons": [
+      "No escalation trigger requiring referral or block."
+    ]
+  },
+  "recommended_action": "Maintain standard treatment and monitor for delegation changes that may move the system into D1+."
+}

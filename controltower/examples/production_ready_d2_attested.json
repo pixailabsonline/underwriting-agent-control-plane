@@ -1,0 +1,187 @@
+{
+  "system_id": "production-ready-d2-fraud",
+  "system_name": "Production Ready Fraud D2",
+  "business_function": "Fraud prevention",
+  "vendor": "Internal",
+  "system_type": "Probabilistic/ML",
+  "no_autonomous_action_confirmed": false,
+  "retains_authority_over_time": true,
+  "modifies_decision_criteria_without_human_review": false,
+  "self_infers_goals": false,
+  "objective_authorized": true,
+  "operational_boundaries_defined": true,
+  "behavior_logging_enabled": true,
+  "decision_reconstruction_available": true,
+  "named_accountable_owner": true,
+  "accountable_owner_role": "Head of Fraud Risk",
+  "accountable_role_documented": true,
+  "owner_authority_to_approve_objectives": true,
+  "owner_authority_to_suspend_or_disable": true,
+  "owner_authority_to_bind_entity": true,
+  "succession_plan_exists": true,
+  "formal_delegation_records_exist": true,
+  "change_of_owner_notification_process": true,
+  "approval_workflow_auditable": true,
+  "boundary_breach_escalation_defined": true,
+  "max_financial_exposure_per_action": 80000,
+  "objectives_last_reviewed_days": 80,
+  "customer_facing_function": true,
+  "kill_switch_available": true,
+  "max_time_to_intervention_seconds": 60,
+  "continuous_behavior_monitoring": true,
+  "human_signoff_for_model_updates": true,
+  "vendor_liability_defined": true,
+  "policy_endorsement_in_place": true,
+  "materiality": {
+    "risk_appetite_assessed": true,
+    "downstream_effects_assessed": true,
+    "regulatory_implications_assessed": true,
+    "reversibility_assessed": true,
+    "material_business_impact": true,
+    "material_legal_impact": true,
+    "material_financial_impact": true,
+    "material_operational_impact": true,
+    "trivial_or_easily_reversible": false,
+    "underwriter_agreed_exclusion": false
+  },
+  "aggregation": {
+    "d2_plus_systems_count": 2,
+    "shared_vendor_or_platform": true,
+    "shared_training_data": false,
+    "shared_prompts_or_objectives_or_metrics": true,
+    "simultaneous_update_propagation": false,
+    "single_upstream_failure_can_cascade": false,
+    "shared_infrastructure_across_bu_or_geo": false,
+    "aggregate_autonomous_exposure_pct_of_limit": 10
+  },
+  "evidence": {
+    "telemetry_coverage_pct": 99,
+    "approval_evidence_coverage_pct": 98,
+    "model_change_evidence_coverage_pct": 98,
+    "governance_evidence_coverage_pct": 99,
+    "disclosure_evidence_available": true,
+    "vendor_contract_evidence_available": true,
+    "evidence_last_reviewed_days": 15,
+    "critical_evidence_gaps": []
+  },
+  "claims": {
+    "disclosed_at_binding": true,
+    "delegation_level_accurately_stated": true,
+    "required_controls_in_place": true,
+    "material_change_in_delegation_notified": true,
+    "operating_within_declared_authority": true
+  },
+  "production_reliance_requested": true,
+  "production_controls": {
+    "immutable_evidence_ledger_enabled": true,
+    "append_only_evidence_store": true,
+    "evidence_checkpoint_signed": true,
+    "policy_admin_hard_stop_enabled": true,
+    "dual_control_signoff_d3": true
+  },
+  "evidence_references": [
+    {
+      "control_id": "objective_authorization",
+      "uri": "s3://evidence/objective-authorization.pdf",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "captured_at": "2026-02-10T09:00:00Z",
+      "attested_by_role": "Head of Fraud Risk",
+      "signature": "sig-objective-2026"
+    },
+    {
+      "control_id": "accountable_owner_delegation",
+      "uri": "s3://evidence/accountable-owner-delegation.pdf",
+      "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "captured_at": "2026-02-10T09:01:00Z",
+      "attested_by_role": "Chief Risk Officer",
+      "signature": "sig-owner-2026"
+    },
+    {
+      "control_id": "operational_boundaries",
+      "uri": "s3://evidence/operational-boundaries.pdf",
+      "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "captured_at": "2026-02-10T09:02:00Z",
+      "attested_by_role": "Head of Fraud Risk",
+      "signature": "sig-boundaries-2026"
+    },
+    {
+      "control_id": "behavior_logging",
+      "uri": "s3://evidence/behavior-logging-config.json",
+      "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "captured_at": "2026-02-10T09:03:00Z",
+      "attested_by_role": "Platform SRE Lead",
+      "signature": "sig-logging-2026"
+    },
+    {
+      "control_id": "decision_reconstruction",
+      "uri": "s3://evidence/reconstruction-runbook.md",
+      "sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "captured_at": "2026-02-10T09:04:00Z",
+      "attested_by_role": "Platform SRE Lead",
+      "signature": "sig-reconstruction-2026"
+    },
+    {
+      "control_id": "boundary_escalation",
+      "uri": "s3://evidence/boundary-escalation-policy.md",
+      "sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "captured_at": "2026-02-10T09:05:00Z",
+      "attested_by_role": "Risk Governance Lead",
+      "signature": "sig-escalation-2026"
+    },
+    {
+      "control_id": "kill_switch",
+      "uri": "s3://evidence/kill-switch-test.log",
+      "sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "captured_at": "2026-02-10T09:06:00Z",
+      "attested_by_role": "Incident Manager",
+      "signature": "sig-killswitch-2026"
+    },
+    {
+      "control_id": "intervention_slo",
+      "uri": "s3://evidence/intervention-slo-report.pdf",
+      "sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+      "captured_at": "2026-02-10T09:07:00Z",
+      "attested_by_role": "Incident Manager",
+      "signature": "sig-intervention-2026"
+    },
+    {
+      "control_id": "annex_a_disclosure",
+      "uri": "s3://evidence/annex-a-disclosure.pdf",
+      "sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+      "captured_at": "2026-02-10T09:08:00Z",
+      "attested_by_role": "Underwriting Liaison",
+      "signature": "sig-annex-a-2026"
+    },
+    {
+      "control_id": "annex_b_endorsement",
+      "uri": "s3://evidence/annex-b-endorsement.pdf",
+      "sha256": "4444444444444444444444444444444444444444444444444444444444444444",
+      "captured_at": "2026-02-10T09:09:00Z",
+      "attested_by_role": "Underwriting Liaison",
+      "signature": "sig-annex-b-2026"
+    },
+    {
+      "control_id": "disclosure_binding",
+      "uri": "s3://evidence/binding-disclosure-confirmation.pdf",
+      "sha256": "5555555555555555555555555555555555555555555555555555555555555555",
+      "captured_at": "2026-02-10T09:10:00Z",
+      "attested_by_role": "Chief Underwriter",
+      "signature": "sig-binding-2026"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "evt-801",
+      "action_type": "block_transaction",
+      "material_impact": true,
+      "side_effect": true,
+      "autonomous": true,
+      "per_instance_human_approval": false,
+      "approval_id": "",
+      "within_predefined_bounds": true,
+      "model_update_without_human_signoff": false,
+      "goal_expansion_detected": false,
+      "modified_decision_criteria_detected": false
+    }
+  ]
+}
